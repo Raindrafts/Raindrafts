@@ -1,147 +1,53 @@
-&#x20;\<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Divya P</h1>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:172554,100:0D1117&text=Divya%20P&fontSize=55&fontColor=7DD3FC&animation=twinkling&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0D1117,50:172554,100:0D1117\&text=Divya%20P\&fontSize=55\&fontColor=7DD3FC\&animation=twinkling\&fontAlignY=38\&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps\&descAlignY=58\&descSize=17)"/>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=900\&color=7DD3FC\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Divya+%F0%9F%91%8B;Building+AI-powered+applications;Turning+curiosity+into+code;Debugging+life%2C+one+bug+at+a+time"/>
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-\<br/>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raindrafts"><img src="https://www.gitskins.com/api/section/stats?username=raindrafts&theme=github-dark&mode=dark" alt="raindrafts's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=raindrafts&theme=nightowl&hide_border=true&cache_seconds=86400" alt="raindrafts's GitHub Streak"  />
+</p>
 
-\<img src="[https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)" width="130"/>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=raindrafts&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=raindrafts&theme=github-dark&mode=dark" alt="Divya P's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=raindrafts&theme=github-dark&mode=dark" alt="raindrafts's Activity Graph" />
+</p>
 
-*Welcome to my little corner of the internet.*
+## 🛠️ Languages & Tools
 
-\</div>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
----
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-### `01 // ABOUT_ME`
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-```yaml
-name: Divya P
-location: Karnataka, India
-education: B.E. Artificial Intelligence & Machine Learning
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-interests:
-  - Generative AI & LLMs
-  - RAG & AI Agents
-  - Full-Stack Development
-  - DevOps & Cloud Computing
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-currently_building:
-  - AI-powered applications
-  - Intelligent developer tools
-  - Scalable web applications
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-motto: "Stay curious. Keep building."
-```
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Divya%20P" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
----
+<div align="center">
+  <!---->
+</div>
 
-### `02 // TECH_STACK`
+<p align="center"><sub>Divya P</sub></p>
 
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github&perline=7&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github\&perline=7\&theme=dark)"/>
-
-\</div>
-
----
-
-### `03 // PROJECTS.exe`
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-**🤖 Meeting-to-Action**
-
-An AI-powered meeting assistant that transforms conversations into structured insights and actionable tasks.
-
-`Python` `FastAPI` `React` `Gemini` `LangGraph` `RAG` `Supabase`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \<td width="50%" valign="top">
-
-**💼 CareerForge AI**
-
-An AI-powered career development platform designed to support career preparation and personalized insights.
-
-`React` `TypeScript` `FastAPI` `Gemini` `PostgreSQL`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-**📊 SEO / GEO Monitoring Dashboard**
-
-A monitoring dashboard for SEO and Generative Engine Optimization performance.
-
-`React` `Python` `FastAPI` `Firebase` `Docker`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \<td width="50%" valign="top">
-
-**🌊 CoastWatch**
-
-A full-stack application using monorepo architecture and shared TypeScript contracts.
-
-`TypeScript` `npm Workspaces` `React` `Node.js`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \</tr> \</table>
-
----
-
-### `04 // GITHUB_STATS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=7DD3FC](https://github-readme-stats.vercel.app/api?username=Raindrafts\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC\&icon_color=7DD3FC)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC](https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC)"/>
-
-\<br/>\<br/>
-
-\<img width="85%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC](https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7DD3FC\&fire=7DD3FC)"/>
-
-\</div>
-
----
-
-### `05 // CONTRIBUTION_MATRIX`
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg](https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg)" width="100%" alt="Contribution snake animation"/>
-
-\</div>
-
----
-
-### `06 // CURRENTLY_LOADING...`
-
-```text
-[██████████████████░░] Generative AI
-[████████████████░░░░] RAG & AI Agents
-[███████████████░░░░░] DevOps & CI/CD
-[██████████████░░░░░░] Cloud & Infrastructure
-```
-
----
-
-### `07 // CONNECT_WITH_ME`
-
-\<div align="center">
-
-\<a href="[https://github.com/Raindrafts](https://github.com/Raindrafts)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a> \<a href="mailto\:divyaprmkumar99\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,50:172554,100:0D1117&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:0D1117,50:172554,100:0D1117\&section=footer)"/>
-
-**`Thanks for stopping by. Now go build something cool!`** ✨
-
-\</div>
+<p align="center"><sub>Divya P · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raindrafts">GitSkins</a></sub></p>
