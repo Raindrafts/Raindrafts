@@ -1,140 +1,147 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# Hi, I'm Divya P 👋
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:172554,100:0D1117&text=Divya%20P&fontSize=55&fontColor=7DD3FC&animation=twinkling&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0D1117,50:172554,100:0D1117\&text=Divya%20P\&fontSize=55\&fontColor=7DD3FC\&animation=twinkling\&fontAlignY=38\&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps\&descAlignY=58\&descSize=17)"/>
 
-### AI/ML Developer | Full-Stack Developer | Exploring DevOps
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=900\&color=7DD3FC\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Divya+%F0%9F%91%8B;Building+AI-powered+applications;Turning+curiosity+into+code;Debugging+life%2C+one+bug+at+a+time"/>
 
-I enjoy building things that solve real problems — from AI-powered applications and intelligent systems to full-stack platforms. I'm curious about how things work, love experimenting with new technologies, and believe the best way to learn is by building.
+\<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Raindrafts-181717?style=flat&logo=github)](https://github.com/Raindrafts)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:divyaprmkumar99@gmail.com)
+\<img src="[https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)" width="130"/>
 
-</div>
+*Welcome to my little corner of the internet.*
 
----
-
-## 👩‍💻 About Me
-
-- 🎓 Pursuing B.E. in Artificial Intelligence & Machine Learning.
-- 🤖 Interested in Generative AI, LLMs, RAG systems and AI Agents.
-- 💻 Building full-stack applications with modern frontend and backend technologies.
-- ⚙️ Exploring DevOps, Docker, Linux and cloud infrastructure.
-- 🌱 Constantly learning, experimenting and turning ideas into working products.
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+### `01 // ABOUT_ME`
 
-**Languages**
+```yaml
+name: Divya P
+location: Karnataka, India
+education: B.E. Artificial Intelligence & Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+interests:
+  - Generative AI & LLMs
+  - RAG & AI Agents
+  - Full-Stack Development
+  - DevOps & Cloud Computing
 
-**Frontend & Backend**
+currently_building:
+  - AI-powered applications
+  - Intelligent developer tools
+  - Scalable web applications
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-**AI / ML & Databases**
-
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![RAG](https://img.shields.io/badge/RAG-5C6BC0?style=flat)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-
-**DevOps & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+motto: "Stay curious. Keep building."
+```
 
 ---
 
-## 🚀 Featured Projects
+### `02 // TECH_STACK`
 
-### 🤖 Meeting-to-Action
+\<div align="center">
 
-An AI-powered application that transforms meeting conversations into structured insights and actionable tasks.
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github&perline=7&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github\&perline=7\&theme=dark)"/>
 
-**Tech:** Python, FastAPI, React, TypeScript, Gemini, LangGraph, RAG, Supabase, PostgreSQL, pgvector.
-
-[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
-
-### 💼 CareerForge AI
-
-An AI-powered career development platform designed to assist users with career preparation and personalized career insights.
-
-**Tech:** React, TypeScript, Tailwind CSS, Python, FastAPI, Google Gemini, Supabase, PostgreSQL, ReportLab.
-
-[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
-
-### 📊 SEO & GEO Monitoring Dashboard
-
-A monitoring platform focused on tracking SEO and Generative Engine Optimization performance through search data and analytics.
-
-**Tech:** React, TypeScript, Python, FastAPI, Firebase, Google Search Console API, OAuth 2.0, Docker.
-
-[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
-
-### ⚙️ CoastWatch
-
-A full-stack application built with a monorepo architecture, shared TypeScript contracts and independently structured frontend and backend applications.
-
-**Tech:** TypeScript, npm Workspaces, React, Node.js, shared contracts and API architecture.
-
-[Repository](ADD_REPOSITORY_LINK)
+\</div>
 
 ---
 
-## 📊 GitHub Statistics
+### `03 // PROJECTS.exe`
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+**🤖 Meeting-to-Action**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+An AI-powered meeting assistant that transforms conversations into structured insights and actionable tasks.
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true" />
+`Python` `FastAPI` `React` `Gemini` `LangGraph` `RAG` `Supabase`
 
-</div>
+[↗ Source Code](ADD_REPOSITORY_LINK)
+
+\</td> \<td width="50%" valign="top">
+
+**💼 CareerForge AI**
+
+An AI-powered career development platform designed to support career preparation and personalized insights.
+
+`React` `TypeScript` `FastAPI` `Gemini` `PostgreSQL`
+
+[↗ Source Code](ADD_REPOSITORY_LINK)
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+**📊 SEO / GEO Monitoring Dashboard**
+
+A monitoring dashboard for SEO and Generative Engine Optimization performance.
+
+`React` `Python` `FastAPI` `Firebase` `Docker`
+
+[↗ Source Code](ADD_REPOSITORY_LINK)
+
+\</td> \<td width="50%" valign="top">
+
+**🌊 CoastWatch**
+
+A full-stack application using monorepo architecture and shared TypeScript contracts.
+
+`TypeScript` `npm Workspaces` `React` `Node.js`
+
+[↗ Source Code](ADD_REPOSITORY_LINK)
+
+\</td> \</tr> \</table>
 
 ---
 
-## 🎯 Currently Exploring
+### `04 // GITHUB_STATS`
 
-- Generative AI and LLM application development
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and agentic workflows
-- Backend engineering and API development
-- Docker, CI/CD and DevOps practices
-- Cloud deployment and infrastructure
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=7DD3FC](https://github-readme-stats.vercel.app/api?username=Raindrafts\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC\&icon_color=7DD3FC)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC](https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC)"/>
+
+\<br/>\<br/>
+
+\<img width="85%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC](https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7DD3FC\&fire=7DD3FC)"/>
+
+\</div>
 
 ---
 
-## 🤝 Let's Connect
+### `05 // CONTRIBUTION_MATRIX`
 
-I'm always interested in discussing technology, collaborating on projects and exploring new ideas.
+\<div align="center">
 
-<div align="center">
+\<img src="[https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg](https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg)" width="100%" alt="Contribution snake animation"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raindrafts)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyaprmkumar99@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD_LINKEDIN_URL)
+\</div>
 
-<br/>
+---
 
-*Curious mind. Continuous learner. Builder at heart.*
+### `06 // CURRENTLY_LOADING...`
 
-</div>
+```text
+[██████████████████░░] Generative AI
+[████████████████░░░░] RAG & AI Agents
+[███████████████░░░░░] DevOps & CI/CD
+[██████████████░░░░░░] Cloud & Infrastructure
+```
+
+---
+
+### `07 // CONNECT_WITH_ME`
+
+\<div align="center">
+
+\<a href="[https://github.com/Raindrafts](https://github.com/Raindrafts)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a> \<a href="mailto\:divyaprmkumar99\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,50:172554,100:0D1117&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:0D1117,50:172554,100:0D1117\&section=footer)"/>
+
+**`Thanks for stopping by. Now go build something cool!`** ✨
+
+\</div>
