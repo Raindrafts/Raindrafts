@@ -1,154 +1,56 @@
-
 <div align="center">
 
-<h1>DIVYA P</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&text=DIVYA%20P&fontSize=80&fontColor=FFFFFF&stroke=777777&strokeWidth=1&animation=twinkling&color=0:090909,50:202020,100:090909&desc=AI%20ENGINEERING%20%2F%2F%20FULL%20STACK%20%2F%2F%20DEVOPS&descSize=15&descColor=BDBDBD&descAlignY=75"/>
 
-<img src="https://raw.githubusercontent.com/Raindrafts/Raindrafts/main/Typing%20Coding%20GIF%20by%20Sugartown%20(1).gif" width="100%" alt="Hacker coding animation"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=19&duration=2200&pause=700&color=FFFFFF&center=true&vCenter=true&width=850&lines=%3E+AI%2FML+DEVELOPER;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+LLMs+%7C+RAG+%7C+AI+AGENTS;%3E+FULL+STACK+%7C+DEVOPS;%3E+ALWAYS+BUILDING.+ALWAYS+LEARNING."/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-FFFFFF?style=for-the-badge&labelColor=171717"/>
-<img src="https://img.shields.io/badge/LOCATION-INDIA-FFFFFF?style=for-the-badge&labelColor=171717"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=700&color=FFFFFF&center=true&vCenter=true&width=800&lines=%3E+INITIALIZING+DIVYA.exe;%3E+AI%2FML+DEVELOPER;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+EXPLORING+LLMs+%7C+RAG+%7C+AI+AGENTS;%3E+FULL+STACK+%2B+DEVOPS;%3E+ALWAYS+BUILDING.+ALWAYS+LEARNING."/>
 
 </div>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Divya P</h1>
 
----
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## `01 // WHOAMI`
+## 📌 About Me
+- 💡 <em><em>Head in the clouds, heart beating loud..</em></em>
 
-```python
-class Divya:
-    def __init__(self):
-        self.name = "Divya P"
-        self.role = "AI/ML & Full Stack Developer"
-        self.education = "B.E. Artificial Intelligence & ML"
-        self.location = "Karnataka, India"
-
-        self.interests = [
-            "Generative AI",
-            "LLMs & RAG",
-            "AI Agents",
-            "Full Stack Development",
-            "DevOps & Cloud"
-        ]
-
-    def motto(self):
-        return "Stay curious. Keep building."
-```
-
-- Exploring Generative AI, LLMs, RAG and AI Agents.
-- Building intelligent applications and full-stack products.
-- Exploring DevOps, Docker, Linux and cloud infrastructure.
-- Learning by experimenting, debugging and building real-world projects.
-
----
-
-## `02 // TECH_STACK`
-
-**LANGUAGES**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts"/>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raindrafts"><img src="https://www.gitskins.com/api/section/stats?username=raindrafts&theme=github-dark&mode=dark" alt="raindrafts's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=raindrafts&theme=nightowl&hide_border=true&cache_seconds=86400" alt="raindrafts's GitHub Streak"  />
 </p>
 
-**FRONTEND & BACKEND**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,fastapi"/>
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=raindrafts&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=raindrafts&theme=github-dark&mode=dark" alt="Divya P's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=raindrafts&theme=github-dark&mode=dark" alt="raindrafts's Activity Graph" />
 </p>
 
-**DATABASES & AI**
+## 🛠️ Languages & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase"/>
-</p>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-**DEVOPS & TOOLS**
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,linux,git,github,vscode"/>
-</p>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## `03 // PROJECTS.exe`
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-### 🤖 Meeting-to-Action
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-An AI-powered meeting assistant that transforms meeting conversations into structured insights and actionable tasks.
-
-`Python` `FastAPI` `React` `TypeScript` `Gemini` `LangGraph` `RAG` `Supabase` `PostgreSQL`
-
-### 💼 CareerForge AI
-
-An AI-powered career development platform designed to assist users with career preparation and personalized insights.
-
-`React` `TypeScript` `Tailwind CSS` `Python` `FastAPI` `Gemini` `Supabase` `PostgreSQL`
-
-### 📊 SEO / GEO Monitoring Dashboard
-
-A monitoring dashboard focused on SEO and Generative Engine Optimization performance using search analytics.
-
-`React` `TypeScript` `Python` `FastAPI` `Firebase` `Google Search Console API` `Docker`
-
-### 🌊 CoastWatch
-
-A full-stack application built around monorepo architecture, shared TypeScript contracts and structured frontend and backend applications.
-
-`TypeScript` `npm Workspaces` `React` `Node.js`
-
----
-
-## `04 // GITHUB_ANALYTICS`
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Divya%20P" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com/?user=Raindrafts&theme=transparent&hide_border=true&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888"/>
-
-</div>
-
----
-
-## `05 // CURRENTLY_LOADING...`
-
-```text
-> Exploring Generative AI       [ IN PROGRESS ]
-> Building RAG Applications     [ IN PROGRESS ]
-> Learning AI Agent Systems     [ IN PROGRESS ]
-> Exploring DevOps & CI/CD      [ IN PROGRESS ]
-> Understanding Cloud Systems   [ IN PROGRESS ]
-```
-
----
-
-## `06 // CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/Raindrafts">
-<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
-</a>
-
-<a href="mailto:divyaprmkumar99@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:090909,100:303030"/>
-
-**EOF — Thanks for visiting my profile.**
-
-*Built with curiosity. Powered by code.*
-
+  <!---->
 </div>
