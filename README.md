@@ -1,248 +1,140 @@
-<div align="center">
-  
-  <!-- Animated Header -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Divya P&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=[Your role]%20at%20[Your company]&descAlign=50&descAlignY=51&descSize=16"/>
-  
-  <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=800&height=100&lines=I'm a developer who gets curious about pretty much everything, starts experimenting, breaks a few things, fixes some, and somehow ends up building something interesting.;[Your motto]" alt="Typing Animation"/>
-  
-</div>
+ <div align="center">
 
----
+# Hi, I'm Divya P 👋
 
-<div align="center">
+### AI/ML Developer | Full-Stack Developer | Exploring DevOps
 
-## 🎯 WHO AM I?
+I enjoy building things that solve real problems — from AI-powered applications and intelligent systems to full-stack platforms. I'm curious about how things work, love experimenting with new technologies, and believe the best way to learn is by building.
 
-<table>
-<tr>
-<td>
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300">
-</td>
-<td>
-
-```yaml
-name: Divya P
-located_in: karnataka , India
-current_company: [Your company]
-current_role: [Your role]
-education: [Your education]
-website: [Your website]
-
-currently_learning: Generative AI, LLMs, RAG, AI Agents, Prompt Engineering, Machine Learning, Deep Learning, Computer Vision, FastAPI, Docker, Linux and Cloud Computing.
-2024_goal: Aspiring AI/ML and Software Engineer passionate about building intelligent applications, exploring emerging technologies, solving real-world problems, and continuously learning through hands-on projects.
-hobbies: [Your hobbies]
-```
-
-</td>
-</tr>
-</table>
+[![GitHub](https://img.shields.io/badge/GitHub-Raindrafts-181717?style=flat&logo=github)](https://github.com/Raindrafts)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:divyaprmkumar99@gmail.com)
 
 </div>
 
 ---
 
+## 👩‍💻 About Me
+
+- 🎓 Pursuing B.E. in Artificial Intelligence & Machine Learning.
+- 🤖 Interested in Generative AI, LLMs, RAG systems and AI Agents.
+- 💻 Building full-stack applications with modern frontend and backend technologies.
+- ⚙️ Exploring DevOps, Docker, Linux and cloud infrastructure.
+- 🌱 Constantly learning, experimenting and turning ideas into working products.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+
+**AI / ML & Databases**
+
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-5C6BC0?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Meeting-to-Action
+
+An AI-powered application that transforms meeting conversations into structured insights and actionable tasks.
+
+**Tech:** Python, FastAPI, React, TypeScript, Gemini, LangGraph, RAG, Supabase, PostgreSQL, pgvector.
+
+[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
+
+### 💼 CareerForge AI
+
+An AI-powered career development platform designed to assist users with career preparation and personalized career insights.
+
+**Tech:** React, TypeScript, Tailwind CSS, Python, FastAPI, Google Gemini, Supabase, PostgreSQL, ReportLab.
+
+[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
+
+### 📊 SEO & GEO Monitoring Dashboard
+
+A monitoring platform focused on tracking SEO and Generative Engine Optimization performance through search data and analytics.
+
+**Tech:** React, TypeScript, Python, FastAPI, Firebase, Google Search Console API, OAuth 2.0, Docker.
+
+[Repository](ADD_REPOSITORY_LINK) · [Live Demo](ADD_LIVE_LINK)
+
+### ⚙️ CoastWatch
+
+A full-stack application built with a monorepo architecture, shared TypeScript contracts and independently structured frontend and backend applications.
+
+**Tech:** TypeScript, npm Workspaces, React, Node.js, shared contracts and API architecture.
+
+[Repository](ADD_REPOSITORY_LINK)
+
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-## 🚀 TECH STACK & TOOLS
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img src="https://skillicons.dev/icons?i=[![My Skills](https://skillicons.dev/icons?i=react,tailwindcss,vite,js,nodejs,python,java,express,fastapi,mysql,mongodb,supabase,docker,kubernetes,jenkins,terraform,ubuntu,linux,git,discord)](https://skillicons.dev)&perline=8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<br/><br/>
-
-<!-- Programming Languages -->
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> **Languages I Speak:**
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
+## 🎯 Currently Exploring
+
+- Generative AI and LLM application development
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and agentic workflows
+- Backend engineering and API development
+- Docker, CI/CD and DevOps practices
+- Cloud deployment and infrastructure
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing technology, collaborating on projects and exploring new ideas.
+
 <div align="center">
 
-## 📊 GITHUB ANALYTICS
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raindrafts)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyaprmkumar99@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD_LINKEDIN_URL)
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raindrafts&custom_title=Divya P's%20GitHub%20Activity%20Graph&bg_color=1a1b27&color=628fdb&line=628fdb&point=628fdb&area_color=628fdb&title_color=628fdb&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🏆 ACHIEVEMENTS & TROPHIES
-
-<img src="https://media.giphy.com/media/3oz8xtBx06mcZWoNJm/giphy.gif" width="40">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Raindrafts&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 💼 FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="100%"/>
-
-### 🎨 Meeting-to-Action
-
-[Your projectDescription1]
-
-**Tech Stack:** ` Python, TypeScript, FastAPI, React, Vite, Google Gemini, LangGraph, Supabase PostgreSQL  with pgvector, RAG, Pydantic, TanStack Query, React Router, Render, Vercel. `
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=netlify)]([Your projectLink1])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo1])
-
-</td>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
-
-### 🚀  Careerforge-ai
-
-[Your projectDescription2]
-
-**Tech Stack:** `React 18, TypeScript, Vite, Tailwind CSS, Zustand, React Hook Form, Zod, Recharts,  Python, FastAPI, Uvicorn, Pydantic, Supabase, PostgreSQL, Google Gemini API, ReportLab, Render,  and Vercel.`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)]([Your projectLink2])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo2])
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="100%"/>
-
-### 🔥  Seo – Geo – Monitoring Dashboard
-
-[Your projectDescription3]
-
-**Tech Stack:** `React, TypeScript, Python, FastAPI, Firebase, Google Search Console API, OAuth 2.0,  Docker, Docker Compose.`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=heroku)]([Your projectLink3])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo3])
-
-</td>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="100%"/>
-
-### ⚡ [Your projectName4]
-
-[Your projectDescription4]
-
-**Tech Stack:** `[Your projectStack4]`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=firebase)]([Your projectLink4])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo4])
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## 🎯 CURRENT FOCUS
-
-<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
-
-```mermaid
-graph LR
-    A[🔭 Currently Working On] --> B[[Your currentProjects]]
-    C[🌱 Learning] --> D[Generative AI, LLMs, RAG, AI Agents, Prompt Engineering, Machine Learning, Deep Learning, Computer Vision, FastAPI, Docker, Linux and Cloud Computing.]
-    E[💬 Ask Me About] --> F[Artificial Intelligence & Machine Learning · Generative AI · LLM Applications · Software Development · Full-Stack Development]
-    G[⚡ Fun Fact] --> H[[Your funFact]]
-    
-    style A fill:#ff6b6b
-    style C fill:#4ecdc4
-    style E fill:#45b7d1
-    style G fill:#96ceb4
-```
-
-</div>
-
----
-
-<div align="center">
-
-## 📈 CONTRIBUTION GRAPH
-
-<img src="https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-## 🌐 CONNECT WITH ME
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)]([Your website])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[Your linkedinUsername])
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/[Your twitterUsername])
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/[Your instagramUsername])
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/[Your youtubeChannel])
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyaprmkumar99@gmail.com)
-
-### 💬 Let's Talk About:
-- 🔥 Web Development & Modern Frameworks
-- 🤖 AI/ML & Data Science
-- 🎨 UI/UX Design Principles
-- 🚀 Startup Ideas & Innovation
-- 📚 Tech Books & Learning Resources
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 WEEKLY DEVELOPMENT BREAKDOWN
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-</div>
-
----
-
-<div align="center">
-
-## 🎵 SPOTIFY PLAYING
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/spotify-playing)](https://spotify-github-profile.vercel.app/api/spotify-playing)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Raindrafts&label=Profile%20Views&color=brightgreen&style=for-the-badge" />
-
-<img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="20%">
-
-### Thanks for visiting! Have a great day! ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer"/>
+*Curious mind. Continuous learner. Builder at heart.*
 
 </div>
