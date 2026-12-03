@@ -1,147 +1,157 @@
 &#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:172554,100:0D1117&text=Divya%20P&fontSize=55&fontColor=7DD3FC&animation=twinkling&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0D1117,50:172554,100:0D1117\&text=Divya%20P\&fontSize=55\&fontColor=7DD3FC\&animation=twinkling\&fontAlignY=38\&desc=AI%20%2F%20ML%20%7C%20Full%20Stack%20%7C%20DevOps\&descAlignY=58\&descSize=17)"/>
+\<h1>DIVYA P\</h1>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=900\&color=7DD3FC\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Divya+%F0%9F%91%8B;Building+AI-powered+applications;Turning+curiosity+into+code;Debugging+life%2C+one+bug+at+a+time"/>
+\<img src="[https://raw.githubusercontent.com/Raindrafts/Raindrafts/main/Typing%20Coding%20GIF%20by%20Sugartown%20(1).gif](https://raw.githubusercontent.com/Raindrafts/Raindrafts/main/Typing%20Coding%20GIF%20by%20Sugartown%20\(1\).gif)" width="100%" alt="Hacker coding animation"/>
 
 \<br/>
 
-\<img src="[https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)" width="130"/>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=19&duration=2200&pause=700&color=FFFFFF&center=true&vCenter=true&width=850&lines=%3E+AI%2FML+DEVELOPER;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+LLMs+%7C+RAG+%7C+AI+AGENTS;%3E+FULL+STACK+%7C+DEVOPS;%3E+ALWAYS+BUILDING.+ALWAYS+LEARNING](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=19\&duration=2200\&pause=700\&color=FFFFFF\&center=true\&vCenter=true\&width=850\&lines=%3E+AI%2FML+DEVELOPER;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+LLMs+%7C+RAG+%7C+AI+AGENTS;%3E+FULL+STACK+%7C+DEVOPS;%3E+ALWAYS+BUILDING.+ALWAYS+LEARNING)."/>
 
-*Welcome to my little corner of the internet.*
+\<br/>
+
+\<img src="[https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-FFFFFF?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-FFFFFF?style=for-the-badge\&labelColor=171717)"/>
+\<img src="[https://img.shields.io/badge/LOCATION-INDIA-FFFFFF?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/LOCATION-INDIA-FFFFFF?style=for-the-badge\&labelColor=171717)"/>
 
 \</div>
 
 ---
 
-### `01 // ABOUT_ME`
+## `01 // WHOAMI`
 
-```yaml
-name: Divya P
-location: Karnataka, India
-education: B.E. Artificial Intelligence & Machine Learning
+```python
+class Divya:
+    def __init__(self):
+        self.name = "Divya P"
+        self.role = "AI/ML & Full Stack Developer"
+        self.education = "B.E. Artificial Intelligence & ML"
+        self.location = "Karnataka, India"
 
-interests:
-  - Generative AI & LLMs
-  - RAG & AI Agents
-  - Full-Stack Development
-  - DevOps & Cloud Computing
+        self.interests = [
+            "Generative AI",
+            "LLMs & RAG",
+            "AI Agents",
+            "Full Stack Development",
+            "DevOps & Cloud"
+        ]
 
-currently_building:
-  - AI-powered applications
-  - Intelligent developer tools
-  - Scalable web applications
-
-motto: "Stay curious. Keep building."
+    def motto(self):
+        return "Stay curious. Keep building."
 ```
 
+- 🤖 Exploring Generative AI, LLMs, RAG and AI Agents.
+- 💻 Building intelligent applications and full-stack products.
+- ⚙️ Exploring DevOps, Docker, Linux and cloud infrastructure.
+- 🚀 Learning by experimenting, debugging and building real-world projects.
+
 ---
 
-### `02 // TECH_STACK`
+## `02 // TECH_STACK`
+
+**LANGUAGES**
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts](https://skillicons.dev/icons?i=python,java,js,ts)"/>
+\</p>
+
+**FRONTEND & BACKEND**
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,fastapi](https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,fastapi)"/>
+\</p>
+
+**AI / ML & DATABASES**
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase)"/> \</p>
+
+**DEVOPS & TOOLS**
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,linux,git,github,vscode](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,linux,git,github,vscode)"/>
+\</p>
+
+---
+
+## `03 // PROJECTS.exe`
+
+### 🤖 Meeting-to-Action
+
+An AI-powered meeting assistant that transforms meeting conversations into structured insights and actionable tasks.
+
+`Python` `FastAPI` `React` `TypeScript` `Gemini` `LangGraph` `RAG` `Supabase` `PostgreSQL`
+
+### 💼 CareerForge AI
+
+An AI-powered career development platform designed to assist users with career preparation and personalized insights.
+
+`React` `TypeScript` `Tailwind CSS` `Python` `FastAPI` `Gemini` `Supabase` `PostgreSQL`
+
+### 📊 SEO / GEO Monitoring Dashboard
+
+A monitoring dashboard focused on SEO and Generative Engine Optimization performance using search analytics.
+
+`React` `TypeScript` `Python` `FastAPI` `Firebase` `Google Search Console API` `Docker`
+
+### 🌊 CoastWatch
+
+A full-stack application built around monorepo architecture, shared TypeScript contracts and structured frontend and backend applications.
+
+`TypeScript` `npm Workspaces` `React` `Node.js` `Shared Contracts`
+
+---
+
+## `04 // GITHUB_ANALYTICS`
 
 \<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github&perline=7&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,react,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,docker,kubernetes,jenkins,terraform,linux,git,github\&perline=7\&theme=dark)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Raindrafts\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=FFFFFF\&text_color=AAAAAA\&icon_color=FFFFFF\&include_all_commits=true)"/>
 
-\</div>
-
----
-
-### `03 // PROJECTS.exe`
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-**🤖 Meeting-to-Action**
-
-An AI-powered meeting assistant that transforms conversations into structured insights and actionable tasks.
-
-`Python` `FastAPI` `React` `Gemini` `LangGraph` `RAG` `Supabase`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \<td width="50%" valign="top">
-
-**💼 CareerForge AI**
-
-An AI-powered career development platform designed to support career preparation and personalized insights.
-
-`React` `TypeScript` `FastAPI` `Gemini` `PostgreSQL`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-**📊 SEO / GEO Monitoring Dashboard**
-
-A monitoring dashboard for SEO and Generative Engine Optimization performance.
-
-`React` `Python` `FastAPI` `Firebase` `Docker`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \<td width="50%" valign="top">
-
-**🌊 CoastWatch**
-
-A full-stack application using monorepo architecture and shared TypeScript contracts.
-
-`TypeScript` `npm Workspaces` `React` `Node.js`
-
-[↗ Source Code](ADD_REPOSITORY_LINK)
-
-\</td> \</tr> \</table>
-
----
-
-### `04 // GITHUB_STATS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=7DD3FC](https://github-readme-stats.vercel.app/api?username=Raindrafts\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC\&icon_color=7DD3FC)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC](https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=7DD3FC)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=AAAAAA](https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts\&layout=compact\&theme=transparent\&hide_border=true\&title_color=FFFFFF\&text_color=AAAAAA)"/>
 
 \<br/>\<br/>
 
-\<img width="85%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts&theme=tokyonight&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC](https://github-readme-streak-stats.herokuapp.com/?user=Raindrafts\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7DD3FC\&fire=7DD3FC)"/>
+\<img width="85%" src="[https://streak-stats.demolab.com/?user=Raindrafts&theme=transparent&hide_border=true&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=888888](https://streak-stats.demolab.com/?user=Raindrafts\&theme=transparent\&hide_border=true\&ring=FFFFFF\&fire=AAAAAA\&currStreakLabel=FFFFFF\&sideLabels=AAAAAA\&dates=888888)"/>
 
 \</div>
 
 ---
 
-### `05 // CONTRIBUTION_MATRIX`
+## `05 // CONTRIBUTION_MATRIX`
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg](https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg)" width="100%" alt="Contribution snake animation"/>
+\<img src="[https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg](https://raw.githubusercontent.com/Raindrafts/Raindrafts/output/snake.svg)" width="100%" alt="GitHub contribution snake"/>
 
 \</div>
 
 ---
 
-### `06 // CURRENTLY_LOADING...`
+## `06 // CURRENTLY_LOADING...`
 
 ```text
-[██████████████████░░] Generative AI
-[████████████████░░░░] RAG & AI Agents
-[███████████████░░░░░] DevOps & CI/CD
-[██████████████░░░░░░] Cloud & Infrastructure
+> Exploring Generative AI       [ IN PROGRESS ]
+> Building RAG Applications     [ IN PROGRESS ]
+> Learning AI Agent Systems     [ IN PROGRESS ]
+> Exploring DevOps & CI/CD      [ IN PROGRESS ]
+> Understanding Cloud Systems  [ IN PROGRESS ]
 ```
 
 ---
 
-### `07 // CONNECT_WITH_ME`
+## `07 // CONNECT`
 
 \<div align="center">
 
-\<a href="[https://github.com/Raindrafts](https://github.com/Raindrafts)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a> \<a href="mailto\:divyaprmkumar99\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
+\<a href="[https://github.com/Raindrafts](https://github.com/Raindrafts)"> \<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=000000)"/> \</a>
+
+\<a href="mailto\:divyaprmkumar99\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000](https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge\&logo=gmail\&logoColor=000000)"/> \</a>
 
 \<br/>\<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,50:172554,100:0D1117&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:0D1117,50:172554,100:0D1117\&section=footer)"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:090909,100:303030](https://capsule-render.vercel.app/api?type=waving\&height=110\&section=footer\&color=0:090909,100:303030)"/>
 
-**`Thanks for stopping by. Now go build something cool!`** ✨
+**`EOF — Thanks for visiting my profile.`**
+
+*Built with curiosity. Powered by code.*
 
 \</div>
