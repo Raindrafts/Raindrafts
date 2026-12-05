@@ -13,7 +13,7 @@
 
 ### `01 / THE PERSON BEHIND THE CODE`</div>
 <p align="center">
-  <strong>I'm Divya, a Computer Science Engineering student specializing in Machine Learning,</strong> with a fascination for the things technology can make possible.
+  <strong>A Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning,</strong> with a fascination for the things technology can make possible.
 </p>
 
 <p align="center">
