@@ -1,46 +1,166 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=42&duration=2800&pause=1200&color=536B91&center=true&vCenter=true&width=850&height=80&lines=Hi%2C+I'm+Divya+P.;Curiosity%2C+translated+into+code.;Ideas+into+intelligence." alt="Divya P." />
 
-<!-- Animated heading -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=1800&pause=800&color=E6EDF3&center=true&vCenter=true&width=700&height=65&lines=Hey%2C+I'm+Divya+P.;Curiosity+in+motion.;Ideas+into+intelligence." />
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1300&color=8B9BB4&center=true&vCenter=true&width=750&height=35&lines=COMPUTER+SCIENCE+%2F%2F+MACHINE+LEARNING;ARTIFICIAL+INTELLIGENCE+%2F%2F+FULL+STACK;THINKING+%2F%2F+BUILDING+%2F%2F+REPEATING" />
-<br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:8B9BB4,100:000000&section=header" width="80%"/>
-</div>
-<br/>
-<div align="center">
+**COMPUTER SCIENCE · ARTIFICIAL INTELLIGENCE · MACHINE LEARNING**
 
-### `01 / THE PERSON BEHIND THE CODE`</div>
-<p align="center">
-  <strong>A Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning,</strong> with a fascination for the things technology can make possible.
-</p>
-
-<p align="center">
-  From building <strong>intelligent systems that turn conversations into action</strong>, to exploring how AI can make <strong>career decisions more meaningful</strong>, I'm interested in creating technology that doesn't just work, but makes a difference.
-</p>
-
-<p align="center">
-  Currently somewhere between <strong>Artificial Intelligence</strong>, <strong>Full-Stack Development</strong>, and the beautiful chaos of learning something new.
-</p>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:8B9BB4,100:000000" width="80%"/>
-
-<br/>
-
-<sub>THINK DEEPLY. BUILD INTENTIONALLY.</sub>
+*Somewhere between logic and imagination, ideas become things.*
 
 </div>
- 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Raindrafts&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Raindrafts&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raindrafts&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+---
+
+## A little about me
+
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning** at CMR Institute of Technology, Bengaluru.
+
+I enjoy exploring how intelligent systems work and building software that makes everyday processes smarter and more useful.
+
+Currently interested in:
+
+- Generative AI, LLMs and AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Full-stack application development
+- Intelligent automation and backend engineering
+- Building practical AI-powered products
+
+> Curiosity is the constant. The tech stack is subject to change.
+
+## The toolkit
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**AI / Machine Learning**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-536B91?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-536B91?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-536B91?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-0081CB?style=flat-square)
+
+**Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Databases / Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+## Selected work
+
+### 01 — Meeting-to-Action
+**Turning conversations into commitments.**
+
+[View repository](https://github.com/Raindrafts/Meeting-to-Action)
+
+An AI-powered meeting automation system that transforms recordings and transcripts into structured summaries, decisions and actionable tasks.
+
+- Extracts action items, owners, deadlines and priorities.
+- Uses LLM-based information extraction and duplicate detection.
+- Integrates Supabase PostgreSQL with pgvector.
+- Connects with GitHub for automated issue creation.
+
+`Python` `TypeScript` `FastAPI` `React` `Gemini` `LangGraph` `RAG`
+
+### 02 — CareerForge AI
+**Making career exploration more intelligent.**
+
+[View repository](https://github.com/Raindrafts/careerforge-ai)
+
+An AI-powered career intelligence platform for skill gap analysis, career exploration and personalized learning paths.
+
+- Recommendations across 15 predefined career roles.
+- Personalized 8–24 week learning roadmaps.
+- AI-powered mock interviews and feedback.
+- Interactive dashboards and downloadable PDF reports.
+
+`React` `TypeScript` `FastAPI` `Gemini` `Supabase` `PostgreSQL`
+
+### 03 — SEO-GEO Monitoring Dashboard
+**Understanding visibility in an evolving search landscape.**
+
+[View repository](https://github.com/SubhanuCloud/seo-geo-monitoring-dashboard)
+
+A dashboard designed to monitor website visibility across traditional search engines and generative AI environments.
+
+- Google Search Console integration.
+- Website crawling and analysis.
+- Search visibility monitoring.
+- SSRF protection and encrypted data handling.
+
+`React` `TypeScript` `Python` `FastAPI` `Firebase` `Docker`
+
+---
+
+## Beyond the screen
+
+**Hackathons**
+
+- Smart India Hackathon — Finalist
+- Ideathon 6.0 — Finalist
+- Trendy Techathon — Participant
+
+**Other achievements**
+
+- 2nd place — Kabaddi, Spardha '25
+- 2nd place — Tug of War, Spardha '25 (Team Captain)
+- VTU Powerlifting and Kabaddi tournaments
+- NSS Volunteer
+
+**Learning**
+
+- IBM SkillsBuild — AI Literacy
+- Infosys Springboard — Python Programming and DSA
+- NPTEL — Cyber Security and Privacy
+
+---
+
+## The GitHub chapter
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Raindrafts&show_icons=true&hide_border=true&title_color=536B91&icon_color=536B91&text_color=41454D&bg_color=ffffff" height="165" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raindrafts&layout=compact&hide_border=true&title_color=536B91&text_color=41454D&bg_color=ffffff" height="165" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Raindrafts&hide_border=true&ring=536B91&fire=536B91&currStreakLabel=536B91&background=ffffff" width="70%" alt="GitHub streak" />
+
+</div>
+
+---
+
+## Elsewhere
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Raindrafts-252A32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raindrafts)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-536B91?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divya-p-864374327/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-747C88?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyapremkumar069@gmail.com)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3500&pause=1200&color=536B91&center=true&vCenter=true&width=650&height=45&lines=Stay+curious.;Keep+building.;There+is+always+more+to+discover." alt="Stay curious. Keep building." />
+
+<sub>THINK DEEPLY. BUILD INTENTIONALLY. STAY CURIOUS.</sub>
+
+</div>
